@@ -742,9 +742,10 @@ function vercelJsonComingSoon() {
     cleanUrls: true,
     trailingSlash: false,
     redirects: [
-      // every page redirects to the coming-soon front page (assets/icons excluded)
+      // every page redirects to the coming-soon front page
+      // (assets/icons and the /prelude recital programme excluded)
       {
-        source: "/((?!assets/|favicon\\.ico|apple-touch-icon\\.png|site\\.webmanifest|robots\\.txt).+)",
+        source: "/((?!assets/|prelude|favicon\\.ico|apple-touch-icon\\.png|site\\.webmanifest|robots\\.txt).+)",
         destination: "/",
         permanent: false
       }
